@@ -34,7 +34,7 @@ function PasswordGenerate()
     const passwordRef = useRef<HTMLInputElement>(null)
 
     const copyPasswordToClipboard = useCallback(() => {
-        passwordRef.current?.select();
+        // passwordRef.current?.select();
         // passwordRef.current?.setSelectionRange(3,5);
         window.navigator.clipboard.writeText(password ?? "")
     },[password])
